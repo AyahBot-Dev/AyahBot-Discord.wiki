@@ -1,6 +1,6 @@
 # Commands:
 
-## Defaults:
+#### Defaults:
 
 * prefix: `!ayah<space>`
 
