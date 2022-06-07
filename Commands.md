@@ -16,6 +16,7 @@
 #### Usage: `<prefix>prefix <new_prefix>`
 #### Parameters (Required): new_prefix
 #### **Guild Only command**
+#### **Administrator Only command**
 
 ![image](https://user-images.githubusercontent.com/96742838/172270535-97dd3127-6912-465b-b404-debe043f796f.png)
 
@@ -24,6 +25,7 @@
 #### Usage: `<prefix>qdefault <translation_name>`
 #### Parameters (Required): translation_name
 #### **Guild Only command**
+#### **Administrator Only command**
 
 ![image](https://user-images.githubusercontent.com/96742838/172270731-d183bac9-0539-4064-8aab-6be6d9644251.png)
 
@@ -57,6 +59,7 @@
 #### Usage: `<prefix>schedule <text_channel_mention> <time_in_24_hrs_format>`
 #### Parameters (Required): text_channel_mention, time_in_24_hrs_format
 #### **Guild Only Command**
+#### **Administrator Only command**
 
 _Note that timezone must be set before you can use this command. See timezone command below_
 
@@ -79,5 +82,6 @@ _Note that timezone must be set before you can use this command. See timezone co
 #### Usage: `<prefix>timezone <timezone>`
 #### Parameters (Required): timezone
 #### **Guild Only command**
+#### **Administrator Only command**
 
 ![image](https://user-images.githubusercontent.com/96742838/172272209-93e0bf54-1e1b-44a2-8e8f-da1cb02fb3a9.png)
