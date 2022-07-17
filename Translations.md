@@ -1,355 +1,355 @@
-**Albanian**
+## Albanian**
 
-• `hasan_efendi` - Translation by: Hasan Efendi Nahi
-• `albanian` - Translation by: Albanian
-• `ahmeti` - Translation by: Albanian Translation
+- `hasan_efendi` - Translation by: Hasan Efendi Nahi
+- `albanian` - Translation by: Albanian
+- `ahmeti` - Translation by: Albanian Translation
 
-**Amazigh**
+## Amazigh**
 
-• `ramdane` - Translation by: Ramdane At Mansour
+- `ramdane` - Translation by: Ramdane At Mansour
 
-**Amharic**
+## Amharic**
 
-• `sadiq_sani` - Translation by: Sadiq and Sani
+- `sadiq_sani` - Translation by: Sadiq and Sani
 
-**Assamese**
+## Assamese**
 
-• `habibur_rahman` - Translation by: Shaykh Rafeequl Islam Habibur-Rahman
-• `as_mokhtasar` - Translation by: Assamese Mokhtasar
+- `habibur_rahman` - Translation by: Shaykh Rafeequl Islam Habibur-Rahman
+- `as_mokhtasar` - Translation by: Assamese Mokhtasar
 
-**Azeri**
+## Azeri**
 
-• `alikhan` - Translation by: Alikhan Musayev
-• `azerbaijani` - Translation by: Azerbaijani
+- `alikhan` - Translation by: Alikhan Musayev
+- `azerbaijani` - Translation by: Azerbaijani
 
-**Bambara**
+## Bambara**
 
-• `mamadyjani` - Translation by: Baba Mamady Jani
-• `sulimankanti` - Translation by: Suliman Kanti
+- `mamadyjani` - Translation by: Baba Mamady Jani
+- `sulimankanti` - Translation by: Suliman Kanti
 
-**Bengali**
+## Bengali**
 
-• `taisirul` - Translation by: Taisirul Quran
-• `mujibur` - Translation by: Sheikh Mujibur Rahman
-• `rawai` - Translation by: Rawai Al-bayan
-• `zakaria` - Translation by: Dr. Abu Bakr Muhammad Zakaria
-• `bn_mokhtasar` - Translation by: Bengali Mokhtasar
+- `taisirul` - Translation by: Taisirul Quran
+- `mujibur` - Translation by: Sheikh Mujibur Rahman
+- `rawai` - Translation by: Rawai Al-bayan
+- `zakaria` - Translation by: Dr. Abu Bakr Muhammad Zakaria
+- `bn_mokhtasar` - Translation by: Bengali Mokhtasar
 
-**Bosnian**
+## Bosnian**
 
-• `bs_darassalam` - Translation by: Dar Al-Salam Center
-• `mehanovic` - Translation by: Muhamed Mehanović
-• `korkut` - Translation by: Besim Korkut
-• `bs_mokhtasar` - Translation by: Bosnian Mokhtasar
+- `bs_darassalam` - Translation by: Dar Al-Salam Center
+- `mehanovic` - Translation by: Muhamed Mehanović
+- `korkut` - Translation by: Besim Korkut
+- `bs_mokhtasar` - Translation by: Bosnian Mokhtasar
 
-**Bulgarian**
+## Bulgarian**
 
-• `theophanov` - Translation by: Tzvetan Theophanov
+- `theophanov` - Translation by: Tzvetan Theophanov
 
-**Central khmer**
+## Central khmer**
 
-• `cambodian_muslim` - Translation by: Cambodian Muslim Community Development
-• `km_mokhtasar` - Translation by: Khmer Mokhtasar
+- `cambodian_muslim` - Translation by: Cambodian Muslim Community Development
+- `km_mokhtasar` - Translation by: Khmer Mokhtasar
 
-**Chechen**
+## Chechen**
 
-• `magomed` - Translation by: Magomed Magomedov
+- `magomed` - Translation by: Magomed Magomedov
 
-**Chinese**
+## Chinese**
 
-• `ma_jain` - Translation by: Chinese Translation (Simplified) - Ma Jain
-• `makin` - Translation by: Muhammad Makin
-• `cn_mokhtasar` - Translation by: Chinese Mokhtasar
+- `ma_jain` - Translation by: Chinese Translation (Simplified) - Ma Jain
+- `makin` - Translation by: Muhammad Makin
+- `cn_mokhtasar` - Translation by: Chinese Mokhtasar
 
-**Czech**
+## Czech**
 
-• `czech` - Translation by: Czech
+- `czech` - Translation by: Czech
 
-**Dari**
+## Dari**
 
-• `badkhashani` - Translation by: Mawlawi Muhammad Anwar Badkhashani
+- `badkhashani` - Translation by: Mawlawi Muhammad Anwar Badkhashani
 
-**Divehi, dhivehi, maldivian**
+## Divehi, dhivehi, maldivian**
 
-• `divehi` - Translation by: Divehi
+- `divehi` - Translation by: Divehi
 
-**Dutch**
+## Dutch**
 
-• `nl_abdalsalam` - Translation by: Malak Faris Abdalsalaam
+- `nl_abdalsalam` - Translation by: Malak Faris Abdalsalaam
 
-**Dutch**
+## Dutch**
 
-• `siregar` - Translation by: Sofian S. Siregar
+- `siregar` - Translation by: Sofian S. Siregar
 
-**English**
+## English**
 
-• `theclearquran` - Translation by: Dr. Mustafa Khattab, the Clear Quran
-• `bridges` - Translation by: Fadel Soliman, Bridges’ translation
-• `maarif_ul_quran` - Translation by: Maarif-ul-Quran
-• `sahih` - Translation by: Saheeh International
-• `hilali` - Translation by: Muhammad Taqi-ud-Din al-Hilali & Muhammad Muhsin Khan
-• `taqiusmani` - Translation by: Mufti Taqi Usmani
-• `haleem` - Translation by: Abdul Haleem
-• `abridged_exp_quran` - Translation by: Abridged Explanation of the Quran
-• `ghali` - Translation by: Dr. Ghali
-• `en_maududi` - Translation by: Tafheem-ul-Quran - Abul Ala Maududi
-• `transliteration` - Translation by: Transliteration
-• `pickthall` - Translation by: English Translation (Pickthall)
-• `yusufali` - Translation by: English Translation (Yusuf Ali)
-• `en_ruwwad` - Translation by: Ruwwad Center
-• `irving` - Translation by: Dr. T. B. Irving
+- `theclearquran` - Translation by: Dr. Mustafa Khattab, the Clear Quran
+- `bridges` - Translation by: Fadel Soliman, Bridges’ translation
+- `maarif_ul_quran` - Translation by: Maarif-ul-Quran
+- `sahih` - Translation by: Saheeh International
+- `hilali` - Translation by: Muhammad Taqi-ud-Din al-Hilali & Muhammad Muhsin Khan
+- `taqiusmani` - Translation by: Mufti Taqi Usmani
+- `haleem` - Translation by: Abdul Haleem
+- `abridged_exp_quran` - Translation by: Abridged Explanation of the Quran
+- `ghali` - Translation by: Dr. Ghali
+- `en_maududi` - Translation by: Tafheem-ul-Quran - Abul Ala Maududi
+- `transliteration` - Translation by: Transliteration
+- `pickthall` - Translation by: English Translation (Pickthall)
+- `yusufali` - Translation by: English Translation (Yusuf Ali)
+- `en_ruwwad` - Translation by: Ruwwad Center
+- `irving` - Translation by: Dr. T. B. Irving
 
-**Finnish**
+## Finnish**
 
-• `finnish` - Translation by: Finnish
+- `finnish` - Translation by: Finnish
 
-**French**
+## French**
 
-• `fr_montada` - Translation by: Montada Islamic Foundation
-• `hamidullah` - Translation by: French Translation(Muhammad Hamidullah)
-• `rashidmaash` - Translation by: Rashid Maash
-• `fr_mokhtasar` - Translation by: French Mokhtasar
+- `fr_montada` - Translation by: Montada Islamic Foundation
+- `hamidullah` - Translation by: French Translation(Muhammad Hamidullah)
+- `rashidmaash` - Translation by: Rashid Maash
+- `fr_mokhtasar` - Translation by: French Mokhtasar
 
-**Ganda**
+## Ganda**
 
-• `african_dev` - Translation by: African Development Foundation
+- `african_dev` - Translation by: African Development Foundation
 
-**German**
+## German**
 
-• `sabiq` - Translation by: The Sabiq company
-• `abureda` - Translation by: Abu Reda Muhammad ibn Ahmad
-• `bubenheims_nadeem` - Translation by: Frank Bubenheim and Nadeem
+- `sabiq` - Translation by: The Sabiq company
+- `abureda` - Translation by: Abu Reda Muhammad ibn Ahmad
+- `bubenheims_nadeem` - Translation by: Frank Bubenheim and Nadeem
 
-**Gujarati**
+## Gujarati**
 
-• `al_umry` - Translation by: Rabila Al-Umry
+- `al_umry` - Translation by: Rabila Al-Umry
 
-**Hausa**
+## Hausa**
 
-• `abubakargumi` - Translation by: Hausa Translation(Abubakar Gumi)
-• `jummi` - Translation by: Abubakar Mahmood Jummi
+- `abubakargumi` - Translation by: Hausa Translation(Abubakar Gumi)
+- `jummi` - Translation by: Abubakar Mahmood Jummi
 
-**Hebrew**
+## Hebrew**
 
-• `hb_darassalam` - Translation by: Dar Al-Salam Center
+- `hb_darassalam` - Translation by: Dar Al-Salam Center
 
-**Hindi**
+## Hindi**
 
-• `al_umari` - Translation by: Maulana Azizul Haque al-Umari
+- `al_umari` - Translation by: Maulana Azizul Haque al-Umari
 
-**Indonesian**
+## Indonesian**
 
-• `king_fahad` - Translation by: King Fahad Quran Complex
-• `indonesian_govt` - Translation by: Indonesian Islamic affairs ministry
-• `id_mokhtasar` - Translation by: Indonesian Mokhtasar
+- `king_fahad` - Translation by: King Fahad Quran Complex
+- `indonesian_govt` - Translation by: Indonesian Islamic affairs ministry
+- `id_mokhtasar` - Translation by: Indonesian Mokhtasar
 
-**Italian**
+## Italian**
 
-• `piccardo` - Translation by: Hamza Roberto Piccardo
-• `othman_al_sharif` - Translation by: Othman al-Sharif
-• `it_mokhtasar` - Translation by: Italian Mokhtasar
+- `piccardo` - Translation by: Hamza Roberto Piccardo
+- `othman_al_sharif` - Translation by: Othman al-Sharif
+- `it_mokhtasar` - Translation by: Italian Mokhtasar
 
-**Japanese**
+## Japanese**
 
-• `ryoichi` - Translation by: Ryoichi Mita
-• `sato` - Translation by: Saeed Sato
-• `jp_mokhtasar` - Translation by: Japanese Mokhtasar
+- `ryoichi` - Translation by: Ryoichi Mita
+- `sato` - Translation by: Saeed Sato
+- `jp_mokhtasar` - Translation by: Japanese Mokhtasar
 
-**Kannada**
+## Kannada**
 
-• `kannada` - Translation by: Kannada Translation
+- `kannada` - Translation by: Kannada Translation
 
-**Kazakh**
+## Kazakh**
 
-• `altay` - Translation by: Khalifa Altay
-• `altai` - Translation by: Khalifah Altai
+- `altay` - Translation by: Khalifa Altay
+- `altai` - Translation by: Khalifah Altai
 
-**Kinyarwanda**
+## Kinyarwanda**
 
-• `rwanda` - Translation by: The Rwanda Muslims Association team
+- `rwanda` - Translation by: The Rwanda Muslims Association team
 
-**Korean**
+## Korean**
 
-• `korean` - Translation by: Korean
-• `choi` - Translation by: Hamed Choi
+- `korean` - Translation by: Korean
+- `choi` - Translation by: Hamed Choi
 
-**Kurdish**
+## Kurdish**
 
-• `burhan` - Translation by: Burhan Muhammad-Amin
-• `bamoki` - Translation by: Muhammad Saleh Bamoki
+- `burhan` - Translation by: Burhan Muhammad-Amin
+- `bamoki` - Translation by: Muhammad Saleh Bamoki
 
-**Malay**
+## Malay**
 
-• `basmeih` - Translation by: Abdullah Muhammad Basmeih
+- `basmeih` - Translation by: Abdullah Muhammad Basmeih
 
-**Malayalam**
+## Malayalam**
 
-• `karakunnu_vanidas` - Translation by: Muhammad Karakunnu and Vanidas Elayavoor
-• `haidar_kanhi` - Translation by: Abdul-Hamid Haidar & Kanhi Muhammad
-• `abdulhameed_kunhi` - Translation by: Malay Translation(Abdul Hameed and Kunhi)
-• `ml_mokhtasar` - Translation by: Malayalam Mokhtasar
+- `karakunnu_vanidas` - Translation by: Muhammad Karakunnu and Vanidas Elayavoor
+- `haidar_kanhi` - Translation by: Abdul-Hamid Haidar & Kanhi Muhammad
+- `abdulhameed_kunhi` - Translation by: Malay Translation(Abdul Hameed and Kunhi)
+- `ml_mokhtasar` - Translation by: Malayalam Mokhtasar
 
-**Maranao**
+## Maranao**
 
-• `marano` - Translation by: Maranao
+- `marano` - Translation by: Maranao
 
-**Marathi**
+## Marathi**
 
-• `shafii_ansari` - Translation by: Muhammad Shafi’i Ansari
+- `shafii_ansari` - Translation by: Muhammad Shafi’i Ansari
 
-**Nepali**
+## Nepali**
 
-• `ahlhadith_nepal` - Translation by: Ahl Al-Hadith Central Society of Nepal
+- `ahlhadith_nepal` - Translation by: Ahl Al-Hadith Central Society of Nepal
 
-**Northern sami**
+## Northern sami**
 
-• `pr_mokhtasar` - Translation by: Persian Mokhtasar
+- `pr_mokhtasar` - Translation by: Persian Mokhtasar
 
-**Norwegian**
+## Norwegian**
 
-• `norwegian` - Translation by: Norwegian
+- `norwegian` - Translation by: Norwegian
 
-**Oromo**
+## Oromo**
 
-• `apaguna` - Translation by: Ghali Apapur Apaghuna
+- `apaguna` - Translation by: Ghali Apapur Apaghuna
 
-**Pashto**
+## Pashto**
 
-• `abulsalam` - Translation by: Zakaria Abulsalam
+- `abulsalam` - Translation by: Zakaria Abulsalam
 
-**Persian**
+## Persian**
 
-• `islamhouse` - Translation by: IslamHouse.com
-• `hussein_taji` - Translation by: Hussein Taji Kal Dari
+- `islamhouse` - Translation by: IslamHouse.com
+- `hussein_taji` - Translation by: Hussein Taji Kal Dari
 
-**Polish**
+## Polish**
 
-• `bielawski` - Translation by: Józef Bielawski
+- `bielawski` - Translation by: Józef Bielawski
 
-**Portuguese**
+## Portuguese**
 
-• `helmi` - Translation by: Helmi Nasr
-• `samir` - Translation by: Portuguese Translation( Samir )
+- `helmi` - Translation by: Helmi Nasr
+- `samir` - Translation by: Portuguese Translation( Samir )
 
-**Romanian**
+## Romanian**
 
-• `roman_islamic_league` - Translation by: Islamic and Cultural League
+- `roman_islamic_league` - Translation by: Islamic and Cultural League
 
-**Romanian**
+## Romanian**
 
-• `grigore` - Translation by: Grigore
+- `grigore` - Translation by: Grigore
 
-**Russian**
+## Russian**
 
-• `aqwaf` - Translation by: Ministry of Awqaf, Egypt
-• `abu_adel` - Translation by: Abu Adel
-• `kuliev` - Translation by: Russian Translation ( Elmir Kuliev )
-• `ru_mokhtasar` - Translation by: Russian Mokhtasar
+- `aqwaf` - Translation by: Ministry of Awqaf, Egypt
+- `abu_adel` - Translation by: Abu Adel
+- `kuliev` - Translation by: Russian Translation ( Elmir Kuliev )
+- `ru_mokhtasar` - Translation by: Russian Mokhtasar
 
-**Sindhi**
+## Sindhi**
 
-• `amroti` - Translation by: Taj Mehmood Amroti
+- `amroti` - Translation by: Taj Mehmood Amroti
 
-**Sinhala, sinhalese**
+## Sinhala, sinhalese**
 
-• `sh_ruwwad` - Translation by: Ruwwad Center
+- `sh_ruwwad` - Translation by: Ruwwad Center
 
-**Somali**
+## Somali**
 
-• `mahmud_abduh` - Translation by: Mahmud Muhammad Abduh
+- `mahmud_abduh` - Translation by: Mahmud Muhammad Abduh
 
-**Spanish**
+## Spanish**
 
-• `isa_garcia` - Translation by: Sheikh Isa Garcia
-• `es_montada` - Translation by: Montada Islamic Foundation
-• `cortes` - Translation by: Spanish Translation(Cortes)
-• `noor` - Translation by: Noor International Center
-• `sp_mokhtasar` - Translation by: Spanish Mokhtasar
+- `isa_garcia` - Translation by: Sheikh Isa Garcia
+- `es_montada` - Translation by: Montada Islamic Foundation
+- `cortes` - Translation by: Spanish Translation(Cortes)
+- `noor` - Translation by: Noor International Center
+- `sp_mokhtasar` - Translation by: Spanish Mokhtasar
 
-**Swahili**
+## Swahili**
 
-• `abubark_khamis` - Translation by: Dr. Abdullah Muhammad Abu Bakr and Sheikh Nasir Khamis
-• `alimuhsin` - Translation by: Ali Muhsin Al-Barwani
+- `abubark_khamis` - Translation by: Dr. Abdullah Muhammad Abu Bakr and Sheikh Nasir Khamis
+- `alimuhsin` - Translation by: Ali Muhsin Al-Barwani
 
-**Swedish**
+## Swedish**
 
-• `knut` - Translation by: Knut Bernström
+- `knut` - Translation by: Knut Bernström
 
-**Tagalog**
+## Tagalog**
 
-• `tl_darassalam` - Translation by: Dar Al-Salam Center
-• `tl_mokhtasar` - Translation by: Tagalog Mokhtasar
+- `tl_darassalam` - Translation by: Dar Al-Salam Center
+- `tl_mokhtasar` - Translation by: Tagalog Mokhtasar
 
-**Tajik**
+## Tajik**
 
-• `mirof_mir` - Translation by: Khawaja Mirof & Khawaja Mir
-• `pioneers` - Translation by: Pioneers of Translation Center
-• `ayati` - Translation by: Tajik
+- `mirof_mir` - Translation by: Khawaja Mirof & Khawaja Mir
+- `pioneers` - Translation by: Pioneers of Translation Center
+- `ayati` - Translation by: Tajik
 
-**Tamil**
+## Tamil**
 
-• `omar_sharif` - Translation by: Sheikh Omar Sharif bin Abdul Salam
-• `jan_trust` - Translation by: Jan Trust Foundation
-• `baqavi` - Translation by: Abdul Hameed Baqavi
+- `omar_sharif` - Translation by: Sheikh Omar Sharif bin Abdul Salam
+- `jan_trust` - Translation by: Jan Trust Foundation
+- `baqavi` - Translation by: Abdul Hameed Baqavi
 
-**Tatar**
+## Tatar**
 
-• `tatar` - Translation by: Tatar
+- `tatar` - Translation by: Tatar
 
-**Telugu**
+## Telugu**
 
-• `abderrahim` - Translation by: Maulana Abder-Rahim ibn Muhammad
+- `abderrahim` - Translation by: Maulana Abder-Rahim ibn Muhammad
 
-**Thai**
+## Thai**
 
-• `society_ins_uni` - Translation by: Society of Institutes and Universities
-• `king_fahad_thai` - Translation by: Thai Translatio (King Fahad Quran Complex)
+- `society_ins_uni` - Translation by: Society of Institutes and Universities
+- `king_fahad_thai` - Translation by: Thai Translatio (King Fahad Quran Complex)
 
-**Turkish**
+## Turkish**
 
-• `tr_darassalam` - Translation by: Dar Al-Salam Center
-• `diyanet` - Translation by: Turkish Translation(Diyanet)
-• `shahin` - Translation by: Muslim Shahin
-• `britch` - Translation by: Shaban Britch
-• `hamdi` - Translation by: Elmalili Hamdi Yazir
-• `tr_mokhtasar` - Translation by: Turkish Mokhtasar
+- `tr_darassalam` - Translation by: Dar Al-Salam Center
+- `diyanet` - Translation by: Turkish Translation(Diyanet)
+- `shahin` - Translation by: Muslim Shahin
+- `britch` - Translation by: Shaban Britch
+- `hamdi` - Translation by: Elmalili Hamdi Yazir
+- `tr_mokhtasar` - Translation by: Turkish Mokhtasar
 
-**Uighur, uyghur**
+## Uighur, uyghur**
 
-• `saleh` - Translation by: Muhammad Saleh
+- `saleh` - Translation by: Muhammad Saleh
 
-**Ukrainian**
+## Ukrainian**
 
-• `yaqubovic` - Translation by: Dr. Mikhailo Yaqubovic
+- `yaqubovic` - Translation by: Dr. Mikhailo Yaqubovic
 
-**Urdu**
+## Urdu**
 
-• `jalandhari` - Translation by: Fatah Muhammad Jalandhari
-• `junagarri` - Translation by: Maulana Muhammad Junagarhi
-• `sayyid_qutb` - Translation by: Fe Zilal al-Qur'an
-• `al_hind` - Translation by: Shaykh al-Hind Mahmud al-Hasan(with Tafsir E Usmani)
-• `bayan` - Translation by: Bayan-ul-Quran
-• `ur_maududi` - Translation by: Tafheem e Qur'an - Syed Abu Ali Maududi
+- `jalandhari` - Translation by: Fatah Muhammad Jalandhari
+- `junagarri` - Translation by: Maulana Muhammad Junagarhi
+- `sayyid_qutb` - Translation by: Fe Zilal al-Qur'an
+- `al_hind` - Translation by: Shaykh al-Hind Mahmud al-Hasan(with Tafsir E Usmani)
+- `bayan` - Translation by: Bayan-ul-Quran
+- `ur_maududi` - Translation by: Tafheem e Qur'an - Syed Abu Ali Maududi
 
-**Uzbek**
+## Uzbek**
 
-• `sodiq` - Translation by: Muhammad Sodiq Muhammad Yusuf (Latin) 
-• `mansour` - Translation by: Alauddin Mansour
-• `sodik` - Translation by: Muhammad Sodik Muhammad Yusuf
+- `sodiq` - Translation by: Muhammad Sodiq Muhammad Yusuf (Latin) 
+- `mansour` - Translation by: Alauddin Mansour
+- `sodik` - Translation by: Muhammad Sodik Muhammad Yusuf
 
-**Vietnamese**
+## Vietnamese**
 
-• `vn_ruwwad` - Translation by: Ruwwad Center
-• `hasan_abdulkarim` - Translation by: Hasan Abdul-Karim
-• `vn_mokhtasar` - Translation by: Vietnamese Mokhtasar
+- `vn_ruwwad` - Translation by: Ruwwad Center
+- `hasan_abdulkarim` - Translation by: Hasan Abdul-Karim
+- `vn_mokhtasar` - Translation by: Vietnamese Mokhtasar
 
-**Yau,yuw**
+## Yau,yuw**
 
-• `silika` - Translation by: Abdul Hamid Silika
+- `silika` - Translation by: Abdul Hamid Silika
 
-**Yoruba**
+## Yoruba**
 
-• `aykyuni` - Translation by: Shaykh Abu Rahimah Mikael Aykyuni
+- `aykyuni` - Translation by: Shaykh Abu Rahimah Mikael Aykyuni
 
 
-Auto generated on: Sun Jul 17 2022 05:45:23 GMT+0600 (Bangladesh Standard Time)
+Auto generated on: Sun Jul 17 2022 14:31:56 GMT+0000 (Coordinated Universal Time)
