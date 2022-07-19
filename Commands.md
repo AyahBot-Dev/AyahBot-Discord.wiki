@@ -3,7 +3,7 @@
 #### Defaults:
 
 * prefix: `!ayah<space>`
-* translation_name `hilali` ([See all translations here](https://github.com/AyahBot-Dev/AyahBot-Discord/wiki/Translations))
+* translation_name: `hilali` ([See all translations here](https://github.com/AyahBot-Dev/AyahBot-Discord/wiki/Translations))
 
 ### `help` command:
 
