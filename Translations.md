@@ -76,9 +76,6 @@
 ## Dutch
 
 - `nl_abdalsalam` - Translation by: Malak Faris Abdalsalaam
-
-## Dutch
-
 - `siregar` - Translation by: Sofian S. Siregar
 
 ## English
@@ -233,11 +230,8 @@
 
 ## Romanian
 
-- `roman_islamic_league` - Translation by: Islamic and Cultural League
-
-## Romanian
-
 - `grigore` - Translation by: Grigore
+- `roman_islamic_league` - Translation by: Islamic and Cultural League
 
 ## Russian
 
@@ -352,4 +346,4 @@
 - `aykyuni` - Translation by: Shaykh Abu Rahimah Mikael Aykyuni
 
 
-Auto generated on: Sun Jul 17 2022 16:19:37 GMT+0000 (Coordinated Universal Time)
+Auto generated on: Fri Jul 22 2022 01:56:20 GMT+0000 (Coordinated Universal Time)
