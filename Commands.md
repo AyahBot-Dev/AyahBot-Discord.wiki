@@ -4,6 +4,7 @@
 
 * prefix: `!ayah<space>`
 * translation_name: `hilali` ([See all translations here](https://github.com/AyahBot-Dev/AyahBot-Discord/wiki/Translations))
+* Use `remove` in prefix and qdefault to reset to defaults.
 
 ### `help` command:
 
@@ -15,7 +16,7 @@
 ### `prefix` command:
 
 * Usage: `<prefix>prefix <new_prefix>`
-* Parameters (Required): new_prefix
+* Parameters (Required): `new_prefix | remove`
 * **Guild Only command**
 * **Administrator Only command**
 
@@ -24,7 +25,7 @@
 ### `qdefault` command:
 
 * Usage: `<prefix>qdefault <translation_name>`
-* Parameters (Required): translation_name
+* Parameters (Required): `translation_name | remove`
 * **Guild Only command**
 * **Administrator Only command**
 
