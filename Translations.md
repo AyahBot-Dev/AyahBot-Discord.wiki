@@ -82,17 +82,17 @@
 
 - `theclearquran` - Translation by: Dr. Mustafa Khattab, the Clear Quran
 - `bridges` - Translation by: Fadel Soliman, Bridges’ translation
-- `maarif_ul_quran` - Translation by: Maarif-ul-Quran
 - `sahih` - Translation by: Saheeh International
+- `maarif_ul_quran` - Translation by: Maarif-ul-Quran
 - `hilali` - Translation by: Muhammad Taqi-ud-Din al-Hilali & Muhammad Muhsin Khan
-- `taqiusmani` - Translation by: Mufti Taqi Usmani
-- `haleem` - Translation by: Abdul Haleem
 - `abridged_exp_quran` - Translation by: Abridged Explanation of the Quran
+- `haleem` - Translation by: Abdul Haleem
+- `taqiusmani` - Translation by: Mufti Taqi Usmani
 - `ghali` - Translation by: Dr. Ghali
 - `en_maududi` - Translation by: Tafheem-ul-Quran - Abul Ala Maududi
 - `transliteration` - Translation by: Transliteration
 - `pickthall` - Translation by: English Translation (Pickthall)
-- `yusufali` - Translation by: English Translation (Yusuf Ali)
+- `yusufali` - Translation by: Abdullah Yusuf Ali
 - `en_ruwwad` - Translation by: Ruwwad Center
 - `irving` - Translation by: Dr. T. B. Irving
 
@@ -103,7 +103,7 @@
 ## French
 
 - `fr_montada` - Translation by: Montada Islamic Foundation
-- `hamidullah` - Translation by: French Translation(Muhammad Hamidullah)
+- `hamidullah` - Translation by: Muhammad Hamidullah
 - `rashidmaash` - Translation by: Rashid Maash
 - `fr_mokhtasar` - Translation by: French Mokhtasar
 
@@ -113,7 +113,6 @@
 
 ## German
 
-- `sabiq` - Translation by: The Sabiq company
 - `abureda` - Translation by: Abu Reda Muhammad ibn Ahmad
 - `bubenheims_nadeem` - Translation by: Frank Bubenheim and Nadeem
 
@@ -137,6 +136,7 @@
 ## Indonesian
 
 - `king_fahad` - Translation by: King Fahad Quran Complex
+- `sabiq` - Translation by: The Sabiq company
 - `indonesian_govt` - Translation by: Indonesian Islamic affairs ministry
 - `id_mokhtasar` - Translation by: Indonesian Mokhtasar
 
@@ -235,8 +235,8 @@
 
 ## Russian
 
-- `aqwaf` - Translation by: Ministry of Awqaf, Egypt
 - `abu_adel` - Translation by: Abu Adel
+- `aqwaf` - Translation by: Ministry of Awqaf, Egypt
 - `kuliev` - Translation by: Russian Translation ( Elmir Kuliev )
 - `ru_mokhtasar` - Translation by: Russian Mokhtasar
 
@@ -346,4 +346,4 @@
 - `aykyuni` - Translation by: Shaykh Abu Rahimah Mikael Aykyuni
 
 
-Auto generated on: Fri Aug 12 2022 02:06:55 GMT+0000 (Coordinated Universal Time)
+Auto generated on: Fri Aug 19 2022 02:24:14 GMT+0000 (Coordinated Universal Time)
