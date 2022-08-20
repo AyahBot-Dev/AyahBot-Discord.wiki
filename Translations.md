@@ -95,6 +95,7 @@
 - `yusufali` - Translation by: Abdullah Yusuf Ali
 - `en_ruwwad` - Translation by: Ruwwad Center
 - `irving` - Translation by: Dr. T. B. Irving
+- `en_wahid_uddin` - Translation by: Maulana Wahiduddin Khan
 
 ## Finnish
 
@@ -324,6 +325,7 @@
 - `al_hind` - Translation by: Shaykh al-Hind Mahmud al-Hasan(with Tafsir E Usmani)
 - `bayan` - Translation by: Bayan-ul-Quran
 - `ur_maududi` - Translation by: Tafheem e Qur'an - Syed Abu Ali Maududi
+- `ur_wahid_uddin` - Translation by: Maulana Wahiduddin Khan
 
 ## Uzbek
 
@@ -346,4 +348,4 @@
 - `aykyuni` - Translation by: Shaykh Abu Rahimah Mikael Aykyuni
 
 
-Auto generated on: Fri Aug 19 2022 02:24:14 GMT+0000 (Coordinated Universal Time)
+Auto generated on: Sat Aug 20 2022 03:46:33 GMT+0000 (Coordinated Universal Time)
