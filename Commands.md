@@ -29,7 +29,7 @@
 * **Guild Only command**
 * **Administrator Only command**
 
-![image](https://user-images.githubusercontent.com/96742838/172270731-d183bac9-0539-4064-8aab-6be6d9644251.png)
+![image](https://user-images.githubusercontent.com/96742838/185728111-af7bedf8-641f-4354-a55b-cf55e20d60ab.png)
 
 ### `quran` command:
 
@@ -37,18 +37,42 @@
 * Parameters (Required): verse_key
 * Parameters (Optional): translation_name
 
-![image](https://user-images.githubusercontent.com/96742838/172270972-4b51ede0-6491-475c-84a9-38917c940e0d.png)
+![image](https://user-images.githubusercontent.com/96742838/185728210-3176cca0-dc63-48f5-bf48-547c9c0a0433.png)
 
-![image](https://user-images.githubusercontent.com/96742838/172270998-4aca6ada-31e8-4be6-80ea-5349022d7e2c.png)
+### `aquran` command:
+
+* Usage: `<prefix>aquran <verse_key>`
+* Parameters (Required): verse_key
+
+![image](https://user-images.githubusercontent.com/96742838/185728152-23adc86d-6497-4b2b-95bd-dd91586dc3bd.png)
+
+### `tquran` command:
+
+* Usage: `<prefix>quran <verse_key> <translation_name>`
+* Parameters (Required): verse_key
+* Parameters (Optional): translation_name
+
+![image](https://user-images.githubusercontent.com/96742838/185728225-ce87bce7-041c-4ddc-84a8-0c6b4ac49995.png)
 
 ### `rquran` command:
 
-* Usage: `<prefix>random <translation_name>`
+* Usage: `<prefix>rquran <translation_name>`
 * Parameters (Optional): translation_name
 
-![image](https://user-images.githubusercontent.com/96742838/172271316-14b65232-2a62-4838-945c-78b7cd95054e.png)
+![image](https://user-images.githubusercontent.com/96742838/185728253-7baffcb0-9d91-4b5c-999b-8604794e8368.png)
 
-![image](https://user-images.githubusercontent.com/96742838/172271338-b9481373-3860-480c-a3fd-5b23a699635d.png)
+### `raquran` command:
+
+* Usage: `<prefix>raquran`
+
+![image](https://user-images.githubusercontent.com/96742838/185728280-61fd51ae-13a2-4ef3-beb0-143c585ae249.png)
+
+### `rtquran` command:
+
+* Usage: `<prefix>rtquran <translation_name>`
+* Parameters (Optional): translation_name
+
+![image](https://user-images.githubusercontent.com/96742838/185728288-97d0379c-31fc-4e55-9bd2-2b46e23e5901.png)
 
 ### `reload` command:
 
@@ -58,14 +82,14 @@
 
 ### `schedule` command:
 
-* Usage: `<prefix>schedule <text_channel_mention> <time_in_24_hrs_format>`
-* Parameters (Required): text_channel_mention, time_in_24_hrs_format
+* Usage: `<prefix>schedule <text_channel_mention> <time_in_24_hrs_format> <ayah_type>`
+* Parameters (Required): text_channel_mention, time_in_24_hrs_format, ayah_type (ayah_type must be one of translated, arabic, both)
 * **Guild Only Command**
 * **Administrator Only command**
 
 _Note that timezone must be set before you can use this command. See timezone command below_
 
-![image](https://user-images.githubusercontent.com/96742838/172271792-1b0b0a5a-2a59-4fd5-ac45-6f0f9bcca867.png)
+![image](https://user-images.githubusercontent.com/96742838/185728311-9692b366-429f-4e39-8d1e-bf9f333eff41.png)
 
 ### `settings` command:
 
@@ -86,4 +110,4 @@ _Note that timezone must be set before you can use this command. See timezone co
 * **Guild Only command**
 * **Administrator Only command**
 
-![image](https://user-images.githubusercontent.com/96742838/172272209-93e0bf54-1e1b-44a2-8e8f-da1cb02fb3a9.png)
+![image](https://user-images.githubusercontent.com/96742838/185728356-50e3ad48-0cf5-4db4-a52f-aae969c9b50c.png)
