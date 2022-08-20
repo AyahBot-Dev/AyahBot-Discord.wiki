@@ -20,7 +20,7 @@
 * **Guild Only command**
 * **Administrator Only command**
 
-![image](https://user-images.githubusercontent.com/96742838/172270535-97dd3127-6912-465b-b404-debe043f796f.png)
+![image](https://user-images.githubusercontent.com/96742838/185728694-88d87161-ca37-4f35-aef5-a260745603c4.png)
 
 ### `qdefault` command:
 
@@ -96,7 +96,7 @@ _Note that timezone must be set before you can use this command. See timezone co
 * Usage: `<prefix>settings`
 * **Guild Only command**
 
-![image](https://user-images.githubusercontent.com/96742838/172272040-699651d2-109a-4d6b-a780-ded1a711c3e8.png)
+![image](https://user-images.githubusercontent.com/96742838/185728659-e7eb79f6-b6a2-4651-95f8-3cbb90ffd342.png)
 
 ### `shutdown` command:
 
