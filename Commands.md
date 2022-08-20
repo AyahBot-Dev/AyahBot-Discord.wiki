@@ -41,7 +41,7 @@
 
 ![image](https://user-images.githubusercontent.com/96742838/172270998-4aca6ada-31e8-4be6-80ea-5349022d7e2c.png)
 
-### `random` command:
+### `rquran` command:
 
 * Usage: `<prefix>random <translation_name>`
 * Parameters (Optional): translation_name
