@@ -103,4 +103,4 @@ _Note that you can still use text commands. But they are temporary and subject t
 
 For example, if you want to get both arabic and translations in #channel everyday at 00:00 in your timezone, you can type `/schedule #channel_mention 00:00 both`. Note that you can customize which translations you want to see.
 
-If you have any other queries regarding these, please don't hesitate to contact us at [the.official.ayahbot@gamil.com](mailto:the.official.ayahbot@gmail.com) or knock us at our Discord ID (AyahBot-Dev#9646)
+If you have any other queries regarding these, please don't hesitate to contact us at [the.official.ayahbot@gmail.com](mailto:the.official.ayahbot@gmail.com) or knock us at our Discord ID (AyahBot-Dev#9646)

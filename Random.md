@@ -44,4 +44,4 @@ _Note that you can still use text commands. But they are temporary and subject t
 For example, you you want to fetch an random ayah with default translation, you can type: `/rtquran`.
 If you want to use any other, just type its translation code with a space, like this: `/rtquran haleem`.
 
-If you have any other queries regarding these, please don't hesitate to contact us at [the.official.ayahbot@gamil.com](mailto:the.official.ayahbot@gmail.com) or knock us at our Discord ID (AyahBot-Dev#9646)
+If you have any other queries regarding these, please don't hesitate to contact us at [the.official.ayahbot@gmail.com](mailto:the.official.ayahbot@gmail.com) or knock us at our Discord ID (AyahBot-Dev#9646)
