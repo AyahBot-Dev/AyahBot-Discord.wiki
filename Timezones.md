@@ -1177,4 +1177,4 @@
 - `Africa/Maputo`
 
 
-Auto generated on: Thu Sep 08 2022 11:43:30 GMT+0000 (Coordinated Universal Time)
+Auto generated on: Thu Sep 08 2022 11:47:50 GMT+0000 (Coordinated Universal Time)
