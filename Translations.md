@@ -82,8 +82,8 @@
 
 - `theclearquran` - Translation by: Dr. Mustafa Khattab, the Clear Quran
 - `bridges` - Translation by: Fadel Soliman, Bridges’ translation
-- `sahih` - Translation by: Saheeh International
 - `maarif_ul_quran` - Translation by: Maarif-ul-Quran
+- `sahih` - Translation by: Saheeh International
 - `hilali` - Translation by: Muhammad Taqi-ud-Din al-Hilali & Muhammad Muhsin Khan
 - `abridged_exp_quran` - Translation by: Abridged Explanation of the Quran
 - `haleem` - Translation by: Abdul Haleem
@@ -105,8 +105,8 @@
 
 - `fr_montada` - Translation by: Montada Islamic Foundation
 - `hamidullah` - Translation by: Muhammad Hamidullah
-- `rashidmaash` - Translation by: Rashid Maash
 - `fr_mokhtasar` - Translation by: French Mokhtasar
+- `rashidmaash` - Translation by: Rashid Maash
 
 ## Ganda
 
@@ -236,8 +236,8 @@
 
 ## Russian
 
-- `abu_adel` - Translation by: Abu Adel
 - `aqwaf` - Translation by: Ministry of Awqaf, Egypt
+- `abu_adel` - Translation by: Abu Adel
 - `kuliev` - Translation by: Russian Translation ( Elmir Kuliev )
 - `ru_mokhtasar` - Translation by: Russian Mokhtasar
 
@@ -348,4 +348,4 @@
 - `aykyuni` - Translation by: Shaykh Abu Rahimah Mikael Aykyuni
 
 
-Auto generated on: Fri Sep 02 2022 02:32:28 GMT+0000 (Coordinated Universal Time)
+Auto generated on: Thu Sep 08 2022 11:43:30 GMT+0000 (Coordinated Universal Time)
