@@ -19,11 +19,11 @@ Permissions required to run these commands:
 
 ### `quran`
 
-You can fetch both translations and arabic ones via `quran` command. The default translation is `hilali` is you haven't configured one (If you want to configure one to be default for your server, then check [here](https://github.com/AyahBot-Dev/AyahBot-Discord/wiki/Scheduling.md#qdefault)). You can see all the list of translations [here](https://github.com/AyahBot-Dev/AyahBot-Discord/wiki/Translations).
+You can fetch both translations and arabic ones via `quran` command. The default translation is `hilali` is you haven't configured one (If you want to configure one to be default for your server, then check [here](https://github.com/AyahBot-Dev/AyahBot-Discord/wiki/Scheduling#qdefault)). You can see all the list of translations [here](https://github.com/AyahBot-Dev/AyahBot-Discord/wiki/Translations).
 You can type `quran` command something like this in a text channel or thread where AyahBot is permitted to view channel and send embeds (also read message history if you are using text commands):
 (using slash command): `/quran <verse_key> <translation_key>`, (using text command): `!ayah quran <verse_key> <translation_key>`
 
-_Note that you can still use text commands. But they are temporary and subject to changes. And that's why we recommend using slash commands. The first `!ayah<space>` is a prefix. You can easily change it to something else or even revert to this. For more on this, check [here](https://github.com/AyahBot-Dev/AyahBot-Discord/wiki/Scheduling.md#prefix)._
+_Note that you can still use text commands. But they are temporary and subject to changes. And that's why we recommend using slash commands. The first `!ayah<space>` is a prefix. You can easily change it to something else or even revert to this. For more on this, check [here](https://github.com/AyahBot-Dev/AyahBot-Discord/wiki/Scheduling#prefix)._
 
 For example, if you want to fetch Surah Baqarah, 23rd ayah, with default translation, you can type: `/quran 2:23`.
 If you want to use any other, just type its translation code after the last space, like this: `/quran 2:23 haleem`.
@@ -33,17 +33,17 @@ If you want to use any other, just type its translation code after the last spac
 You can also fetch only arabic ayahs via `aquran` command. You can type `aquran` command something like this in a text channel or thread where AyahBot is permitted to view channel and send embeds (also read message history if you are using text commands):
 (using slash command): `/aquran <verse_key>` (using text command): `!ayah aquran <verse_key>`
 
-_Note that you can still use text commands. But they are temporary and subject to changes. And that's why we recommend using slash commands. The first `!ayah<space>` is a prefix. You can easily change it to something else or even revert to this. For more on this, check [here](https://github.com/AyahBot-Dev/AyahBot-Discord/wiki/Scheduling.md#prefix)_
+_Note that you can still use text commands. But they are temporary and subject to changes. And that's why we recommend using slash commands. The first `!ayah<space>` is a prefix. You can easily change it to something else or even revert to this. For more on this, check [here](https://github.com/AyahBot-Dev/AyahBot-Discord/wiki/Scheduling#prefix)_
 
 For example, if you want to fetch only arabic version of Surah Baqarah, 23rd ayah, you can type: `/aquran 2:23`.
 
 ### `tquran`
 
-You can fetch only translations via `tquran` command. The default translation is `hilali` is you haven't configured one (If you want to configure one to be default for your server, then check [here](https://github.com/AyahBot-Dev/AyahBot-Discord/wiki/Scheduling.md#qdefault)). You can see all the list of translations [here](https://github.com/AyahBot-Dev/AyahBot-Discord/wiki/Translations).
+You can fetch only translations via `tquran` command. The default translation is `hilali` is you haven't configured one (If you want to configure one to be default for your server, then check [here](https://github.com/AyahBot-Dev/AyahBot-Discord/wiki/Scheduling#qdefault)). You can see all the list of translations [here](https://github.com/AyahBot-Dev/AyahBot-Discord/wiki/Translations).
 You can type `tquran` command something like this in a text channel or thread where AyahBot is permitted to view channel and send embeds (also read message history if you are using text commands):
 (using slash command): `/tquran <verse_key> <translation_key>` (using text command): `!ayah tquran <verse_key> <translation_key>`
 
-_Note that you can still use text commands. But they are temporary and subject to changes. And that's why we recommend using slash commands. The first `!ayah<space>` is a prefix. You can easily change it to something else or even revert to this. For more on this, check [here](https://github.com/AyahBot-Dev/AyahBot-Discord/wiki/Scheduling.md#prefix)._
+_Note that you can still use text commands. But they are temporary and subject to changes. And that's why we recommend using slash commands. The first `!ayah<space>` is a prefix. You can easily change it to something else or even revert to this. For more on this, check [here](https://github.com/AyahBot-Dev/AyahBot-Discord/wiki/Scheduling#prefix)._
 
 For example, if you want to fetch Surah Baqarah, 23rd ayah, with default translation, you can type: `/tquran 2:23`.
 If you want to use any other, just type its translation code after the last space, like this: `/tquran 2:23 haleem`.

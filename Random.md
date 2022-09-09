@@ -15,11 +15,11 @@ Permissions required to run these commands:
 
 ### `rquran`
 
-You can fetch random quran ayah with both trandlations and arabic. The default translation is `hilali` is you haven't configured one (If you want to configure one to be default for your server, then check [here](https://github.com/AyahBot-Dev/AyahBot-Discord/wiki/Scheduling.md#qdefault)). You can see all the list of translations [here](https://github.com/AyahBot-Dev/AyahBot-Discord/wiki/Translations).
+You can fetch random quran ayah with both trandlations and arabic. The default translation is `hilali` is you haven't configured one (If you want to configure one to be default for your server, then check [here](https://github.com/AyahBot-Dev/AyahBot-Discord/wiki/Scheduling#qdefault)). You can see all the list of translations [here](https://github.com/AyahBot-Dev/AyahBot-Discord/wiki/Translations).
 You can type `rquran` command something like this in a text channel or thread where AyahBot is permitted to view channel and send embeds (also read message history if you are using text commands):
 (using slash command): `/rquran <translation_key>`, (using text command): `!ayah rquran <translation_key>`
 
-_Note that you can still use text commands. But they are temporary and subject to changes. And that's why we recommend using slash commands. The first `!ayah<space>` is a prefix. You can easily change it to something else or even revert to this. For more on this, check [here](https://github.com/AyahBot-Dev/AyahBot-Discord/wiki/Scheduling.md#prefix)._
+_Note that you can still use text commands. But they are temporary and subject to changes. And that's why we recommend using slash commands. The first `!ayah<space>` is a prefix. You can easily change it to something else or even revert to this. For more on this, check [here](https://github.com/AyahBot-Dev/AyahBot-Discord/wiki/Scheduling#prefix)._
 
 For example, you you want to fetch an random ayah with default translation, you can type: `/rquran`.
 If you want to use any other, just type its translation code with a space, like this: `/rquran haleem`.
@@ -29,17 +29,17 @@ If you want to use any other, just type its translation code with a space, like 
 You can also fetch only arabic random ayahs via `raquran` command. You can type `raquran` command something like this in a text channel or thread where AyahBot is permitted to view channel and send embeds (also read message history if you are using text commands):
 (using slash command): `/raquran`, (using text command): `!ayah raquran`
 
-_Note that you can still use text commands. But they are temporary and subject to changes. And that's why we recommend using slash commands. The first `!ayah<space>` is a prefix. You can easily change it to something else or even revert to this. For more on this, check [here](https://github.com/AyahBot-Dev/AyahBot-Discord/wiki/Scheduling.md#prefix)_
+_Note that you can still use text commands. But they are temporary and subject to changes. And that's why we recommend using slash commands. The first `!ayah<space>` is a prefix. You can easily change it to something else or even revert to this. For more on this, check [here](https://github.com/AyahBot-Dev/AyahBot-Discord/wiki/Scheduling#prefix)_
 
 For example, if you want to fetch only arabic version of a random ayah, you can type: `/raquran`.
 
 ### `rtquran`
 
-You can fetch random quran ayah with only translations. The default translation is `hilali` is you haven't configured one (If you want to configure one to be default for your server, then check [here](https://github.com/AyahBot-Dev/AyahBot-Discord/wiki/Scheduling.md#qdefault)). You can see all the list of translations [here](https://github.com/AyahBot-Dev/AyahBot-Discord/wiki/Translations).
+You can fetch random quran ayah with only translations. The default translation is `hilali` is you haven't configured one (If you want to configure one to be default for your server, then check [here](https://github.com/AyahBot-Dev/AyahBot-Discord/wiki/Scheduling#qdefault)). You can see all the list of translations [here](https://github.com/AyahBot-Dev/AyahBot-Discord/wiki/Translations).
 You can type `rtquran` command something like this in a text channel or thread where AyahBot is permitted to view channel and send embeds (also read message history if you are using text commands):
 (using slash command): `/rtquran <translation_key>`, (using text command): `!ayah rtquran <translation_key>`
 
-_Note that you can still use text commands. But they are temporary and subject to changes. And that's why we recommend using slash commands. The first `!ayah<space>` is a prefix. You can easily change it to something else or even revert to this. For more on this, check [here](https://github.com/AyahBot-Dev/AyahBot-Discord/wiki/Scheduling.md#prefix)._
+_Note that you can still use text commands. But they are temporary and subject to changes. And that's why we recommend using slash commands. The first `!ayah<space>` is a prefix. You can easily change it to something else or even revert to this. For more on this, check [here](https://github.com/AyahBot-Dev/AyahBot-Discord/wiki/Scheduling#prefix)._
 
 For example, you you want to fetch an random ayah with default translation, you can type: `/rtquran`.
 If you want to use any other, just type its translation code with a space, like this: `/rtquran haleem`.
