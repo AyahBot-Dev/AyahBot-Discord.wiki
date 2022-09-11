@@ -13,5 +13,5 @@ Welcome to the AyahBot-Discord wiki!
 - After inviting AyahBot, you need to setup it
 - For that, first you need to setup timezone in your server, check this page [here](https://github.com/AyahBot-Dev/AyahBot-Discord/wiki/Scheduling#timezone)
 - Then you will can setup a custom quran translation or just use the default `hilali`, if you want to customize it, you can check this page [here](https://github.com/AyahBot-Dev/AyahBot-Discord/wiki/Scheduling#qdefault)
-- After these, you need to choose a channel where AyahBot will send ayahs, give AyahBot permissions to send embed links, view messages and read messages in that channel. If you are with that, check this page [here](https://github.com/AyahBot-Dev/AyahBot-Discord/wiki/Scheduling#schedule), this command will help you schedule daily ayahs.
+- After these, you need to choose a channel where AyahBot will send ayahs, give AyahBot permissions to send embed links, view the channel and send messages in that channel. If you are with that, check this page [here](https://github.com/AyahBot-Dev/AyahBot-Discord/wiki/Scheduling#schedule), this command will help you schedule daily ayahs.
 - After all these you are done, just wait the time to come, when the first will show up!

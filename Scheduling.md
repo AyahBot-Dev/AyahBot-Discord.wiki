@@ -11,6 +11,7 @@ You can type `settings` command something like this in a text channel or thread 
 Permissions required to run this command:
 
 - User doesn't need any special permission
+- It is a **Guild-Only** Command
 - Bot needs:
   - Read Messages (Only needed for text commands)
   - View Channel
@@ -31,6 +32,7 @@ You can type `timezone` command something like this in a text channel or thread 
 Permissions required to run this command:
 
 - User needs **Administrator** permissions.
+- It is a **Guild-Only** Command
 - Bot needs:
   - Read Messages (Only needed for text commands)
   - View Channel
@@ -52,6 +54,7 @@ You can type `qdefault` command something like this in a text channel or thread 
 Permissions required to run this command:
 
 - User needs **Administrator** permissions.
+- It is a **Guild-Only** Command
 - Bot needs:
   - Read Messages (Only needed for text commands)
   - View Channel
@@ -71,6 +74,7 @@ You can type `prefix` command something like this in a text channel or thread wh
 Permissions required to run this command:
 
 - User needs **Administrator** permissions.
+- It is a **Guild-Only** Command
 - Bot needs:
   - Read Messages (Only needed for text commands)
   - View Channel
@@ -94,8 +98,9 @@ When you're done with thinking and choosing these, you can use the `schedule` co
 Permissions required to run this command:
 
 - User needs **Administrator** permissions.
+- It is a **Guild-Only** Command
 - Bot needs:
-  - Read Messages (Only needed for text commands)
+  - Send Messages
   - View Channel
   - Embed Links
 
