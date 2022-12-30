@@ -38,8 +38,8 @@
 - `Antarctica/Palmer`
 - `Antarctica/Rothera`
 - `Antarctica/Troll`
-- `Antarctica/Vostok`
 - `Asia/Riyadh`
+- `Asia/Urumqi`
 - `Pacific/Auckland`
 - `Pacific/Port_Moresby`
 
@@ -139,7 +139,7 @@
 
 ### Brunei (Country code: 'BN')
 
-- `Asia/Brunei`
+- `Asia/Kuching`
 
 ### Bolivia (Country code: 'BO')
 
@@ -178,7 +178,6 @@
 
 ### Bouvet Island (Country code: 'BV')
 
-- `Europe/Oslo`
 
 ### Botswana (Country code: 'BW')
 
@@ -205,18 +204,14 @@
 - `America/Inuvik`
 - `America/Iqaluit`
 - `America/Moncton`
-- `America/Nipigon`
 - `America/Panama`
-- `America/Pangnirtung`
 - `America/Phoenix`
 - `America/Puerto_Rico`
-- `America/Rainy_River`
 - `America/Rankin_Inlet`
 - `America/Regina`
 - `America/Resolute`
 - `America/St_Johns`
 - `America/Swift_Current`
-- `America/Thunder_Bay`
 - `America/Toronto`
 - `America/Vancouver`
 - `America/Whitehorse`
@@ -225,7 +220,7 @@
 
 ### Cocos Islands (Country code: 'CC')
 
-- `Indian/Cocos`
+- `Asia/Yangon`
 
 ### Democratic Republic of the Congo (Country code: 'CD')
 
@@ -289,7 +284,7 @@
 
 ### Christmas Island (Country code: 'CX')
 
-- `Indian/Christmas`
+- `Asia/Bangkok`
 
 ### Cyprus (Country code: 'CY')
 
@@ -311,7 +306,7 @@
 
 ### Denmark (Country code: 'DK')
 
-- `Europe/Copenhagen`
+- `Europe/Berlin`
 
 ### Dominica (Country code: 'DM')
 
@@ -370,9 +365,9 @@
 
 ### Micronesia (Country code: 'FM')
 
-- `Pacific/Chuuk`
+- `Pacific/Guadalcanal`
 - `Pacific/Kosrae`
-- `Pacific/Pohnpei`
+- `Pacific/Port_Moresby`
 
 ### Faroe Islands (Country code: 'FO')
 
@@ -467,7 +462,6 @@
 
 ### Heard Island and McDonald Islands (Country code: 'HM')
 
-- `Indian/Kerguelen`
 
 ### Honduras (Country code: 'HN')
 
@@ -522,7 +516,7 @@
 
 ### Iceland (Country code: 'IS')
 
-- `Atlantic/Reykjavik`
+- `Africa/Abidjan`
 
 ### Italy (Country code: 'IT')
 
@@ -630,7 +624,7 @@
 
 ### Luxembourg (Country code: 'LU')
 
-- `Europe/Luxembourg`
+- `Europe/Brussels`
 
 ### Latvia (Country code: 'LV')
 
@@ -646,7 +640,7 @@
 
 ### Monaco (Country code: 'MC')
 
-- `Europe/Monaco`
+- `Europe/Paris`
 
 ### Moldova (Country code: 'MD')
 
@@ -667,7 +661,7 @@
 ### Marshall Islands (Country code: 'MH')
 
 - `Pacific/Kwajalein`
-- `Pacific/Majuro`
+- `Pacific/Tarawa`
 
 ### North Macedonia (Country code: 'MK')
 
@@ -728,6 +722,7 @@
 - `America/Bahia_Banderas`
 - `America/Cancun`
 - `America/Chihuahua`
+- `America/Ciudad_Juarez`
 - `America/Hermosillo`
 - `America/Matamoros`
 - `America/Mazatlan`
@@ -739,7 +734,6 @@
 
 ### Malaysia (Country code: 'MY')
 
-- `Asia/Kuala_Lumpur`
 - `Asia/Kuching`
 - `Asia/Singapore`
 
@@ -773,11 +767,11 @@
 
 ### Netherlands (Country code: 'NL')
 
-- `Europe/Amsterdam`
+- `Europe/Brussels`
 
 ### Norway (Country code: 'NO')
 
-- `Europe/Oslo`
+- `Europe/Berlin`
 
 ### Nepal (Country code: 'NP')
 
@@ -868,7 +862,7 @@
 
 ### Réunion (Country code: 'RE')
 
-- `Indian/Reunion`
+- `Asia/Dubai`
 
 ### Romania (Country code: 'RO')
 
@@ -922,7 +916,7 @@
 
 ### Seychelles (Country code: 'SC')
 
-- `Indian/Mahe`
+- `Asia/Dubai`
 
 ### Sudan (Country code: 'SD')
 
@@ -930,7 +924,7 @@
 
 ### Sweden (Country code: 'SE')
 
-- `Europe/Stockholm`
+- `Europe/Berlin`
 
 ### Singapore (Country code: 'SG')
 
@@ -946,7 +940,7 @@
 
 ### Svalbard and Jan Mayen (Country code: 'SJ')
 
-- `Europe/Oslo`
+- `Europe/Berlin`
 
 ### Slovakia (Country code: 'SK')
 
@@ -1006,8 +1000,8 @@
 
 ### French Southern Territories (Country code: 'TF')
 
-- `Indian/Kerguelen`
-- `Indian/Reunion`
+- `Asia/Dubai`
+- `Indian/Maldives`
 
 ### Togo (Country code: 'TG')
 
@@ -1041,7 +1035,7 @@
 
 - `Pacific/Tongatapu`
 
-### Turkey (Country code: 'TR')
+### Türkiye (Country code: 'TR')
 
 - `Europe/Istanbul`
 
@@ -1051,7 +1045,7 @@
 
 ### Tuvalu (Country code: 'TV')
 
-- `Pacific/Funafuti`
+- `Pacific/Tarawa`
 
 ### Taiwan (Country code: 'TW')
 
@@ -1063,10 +1057,8 @@
 
 ### Ukraine (Country code: 'UA')
 
-- `Europe/Kiev`
+- `Europe/Kyiv`
 - `Europe/Simferopol`
-- `Europe/Uzhgorod`
-- `Europe/Zaporozhye`
 
 ### Uganda (Country code: 'UG')
 
@@ -1076,7 +1068,7 @@
 
 - `Pacific/Honolulu`
 - `Pacific/Pago_Pago`
-- `Pacific/Wake`
+- `Pacific/Tarawa`
 
 ### United States of America (Country code: 'US')
 
@@ -1150,7 +1142,7 @@
 
 ### Wallis and Futuna (Country code: 'WF')
 
-- `Pacific/Wallis`
+- `Pacific/Tarawa`
 
 ### Samoa (Country code: 'WS')
 
@@ -1177,4 +1169,4 @@
 - `Africa/Maputo`
 
 
-Auto generated on: Fri Nov 18 2022 02:03:20 GMT+0000 (Coordinated Universal Time)
+Auto generated on: Fri Dec 30 2022 01:37:18 GMT+0000 (Coordinated Universal Time)
