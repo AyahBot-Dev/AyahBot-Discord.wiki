@@ -348,4 +348,4 @@
 - `aykyuni` - Translation by: Shaykh Abu Rahimah Mikael Aykyuni
 
 
-Auto generated on: Fri Mar 03 2023 03:30:26 GMT+0000 (Coordinated Universal Time)
+Auto generated on: Fri Mar 10 2023 01:49:58 GMT+0000 (Coordinated Universal Time)
