@@ -10,6 +10,8 @@ Welcome to the AyahBot-Discord wiki!
 
 ### Setup AyahBot in your server
 
+You can just watch the video on how to do it in this video: https://youtu.be/VRVsl37WsyE \
+or you can follow the steps:
 - After inviting AyahBot, you need to setup it
 - For that, first you need to setup timezone in your server, check this page [here](https://github.com/AyahBot-Dev/AyahBot-Discord/wiki/Scheduling#timezone)
 - Then you will can setup a custom quran translation or just use the default `hilali`, if you want to customize it, you can check this page [here](https://github.com/AyahBot-Dev/AyahBot-Discord/wiki/Scheduling#qdefault)
