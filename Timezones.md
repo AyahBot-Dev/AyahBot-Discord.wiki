@@ -176,9 +176,6 @@
 
 - `Asia/Thimphu`
 
-### Bouvet Island (Country code: 'BV')
-
-
 ### Botswana (Country code: 'BW')
 
 - `Africa/Maputo`
@@ -216,7 +213,6 @@
 - `America/Vancouver`
 - `America/Whitehorse`
 - `America/Winnipeg`
-- `America/Yellowknife`
 
 ### Cocos Islands (Country code: 'CC')
 
@@ -459,9 +455,6 @@
 ### Hong Kong (Country code: 'HK')
 
 - `Asia/Hong_Kong`
-
-### Heard Island and McDonald Islands (Country code: 'HM')
-
 
 ### Honduras (Country code: 'HN')
 
@@ -1066,7 +1059,6 @@
 
 ### United States Minor Outlying Islands (Country code: 'UM')
 
-- `Pacific/Honolulu`
 - `Pacific/Pago_Pago`
 - `Pacific/Tarawa`
 
@@ -1169,4 +1161,4 @@
 - `Africa/Maputo`
 
 
-Auto generated on: Fri Jun 30 2023 01:48:49 GMT+0000 (Coordinated Universal Time)
+Auto generated on: Fri Jul 07 2023 01:54:08 GMT+0000 (Coordinated Universal Time)
