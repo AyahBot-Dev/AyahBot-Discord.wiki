@@ -15,7 +15,6 @@
 ## Assamese
 
 - `habibur_rahman` - Translation by: Shaykh Rafeequl Islam Habibur-Rahman
-- `as_mokhtasar` - Translation by: Assamese Mokhtasar
 
 ## Azeri
 
@@ -33,14 +32,12 @@
 - `mujibur` - Translation by: Sheikh Mujibur Rahman
 - `rawai` - Translation by: Rawai Al-bayan
 - `zakaria` - Translation by: Dr. Abu Bakr Muhammad Zakaria
-- `bn_mokhtasar` - Translation by: Bengali Mokhtasar
 
 ## Bosnian
 
 - `bs_darassalam` - Translation by: Dar Al-Salam Center
 - `mehanovic` - Translation by: Muhamed Mehanović
 - `korkut` - Translation by: Besim Korkut
-- `bs_mokhtasar` - Translation by: Bosnian Mokhtasar
 
 ## Bulgarian
 
@@ -49,7 +46,6 @@
 ## Central khmer
 
 - `cambodian_muslim` - Translation by: Cambodian Muslim Community Development
-- `km_mokhtasar` - Translation by: Khmer Mokhtasar
 
 ## Chechen
 
@@ -59,7 +55,6 @@
 
 - `ma_jain` - Translation by: Chinese Translation (Simplified) - Ma Jain
 - `makin` - Translation by: Muhammad Makin
-- `cn_mokhtasar` - Translation by: Chinese Mokhtasar
 
 ## Czech
 
@@ -71,7 +66,7 @@
 
 ## Divehi, dhivehi, maldivian
 
-- `divehi` - Translation by: Divehi
+- `divehi` - Translation by: Office of the president of Maldives
 
 ## Dutch
 
@@ -82,12 +77,12 @@
 
 - `theclearquran` - Translation by: Dr. Mustafa Khattab, the Clear Quran
 - `bridges` - Translation by: Fadel Soliman, Bridges’ translation
-- `maarif_ul_quran` - Translation by: Maarif-ul-Quran
 - `sahih` - Translation by: Saheeh International
+- `maarif_ul_quran` - Translation by: Maarif-ul-Quran
 - `hilali` - Translation by: Muhammad Taqi-ud-Din al-Hilali & Muhammad Muhsin Khan
+- `taqiusmani` - Translation by: Mufti Taqi Usmani
 - `abridged_exp_quran` - Translation by: Abridged Explanation of the Quran
 - `haleem` - Translation by: Abdul Haleem
-- `taqiusmani` - Translation by: Mufti Taqi Usmani
 - `ghali` - Translation by: Dr. Ghali
 - `en_maududi` - Translation by: Tafheem-ul-Quran - Abul Ala Maududi
 - `transliteration` - Translation by: Transliteration
@@ -105,7 +100,6 @@
 
 - `fr_montada` - Translation by: Montada Islamic Foundation
 - `hamidullah` - Translation by: Muhammad Hamidullah
-- `fr_mokhtasar` - Translation by: French Mokhtasar
 - `rashidmaash` - Translation by: Rashid Maash
 
 ## Ganda
@@ -139,19 +133,16 @@
 - `king_fahad` - Translation by: King Fahad Quran Complex
 - `sabiq` - Translation by: The Sabiq company
 - `indonesian_govt` - Translation by: Indonesian Islamic affairs ministry
-- `id_mokhtasar` - Translation by: Indonesian Mokhtasar
 
 ## Italian
 
 - `piccardo` - Translation by: Hamza Roberto Piccardo
 - `othman_al_sharif` - Translation by: Othman al-Sharif
-- `it_mokhtasar` - Translation by: Italian Mokhtasar
 
 ## Japanese
 
 - `ryoichi` - Translation by: Ryoichi Mita
 - `sato` - Translation by: Saeed Sato
-- `jp_mokhtasar` - Translation by: Japanese Mokhtasar
 
 ## Kannada
 
@@ -185,7 +176,6 @@
 - `karakunnu_vanidas` - Translation by: Muhammad Karakunnu and Vanidas Elayavoor
 - `haidar_kanhi` - Translation by: Abdul-Hamid Haidar & Kanhi Muhammad
 - `abdulhameed_kunhi` - Translation by: Malay Translation(Abdul Hameed and Kunhi)
-- `ml_mokhtasar` - Translation by: Malayalam Mokhtasar
 
 ## Maranao
 
@@ -198,10 +188,6 @@
 ## Nepali
 
 - `ahlhadith_nepal` - Translation by: Ahl Al-Hadith Central Society of Nepal
-
-## Northern sami
-
-- `pr_mokhtasar` - Translation by: Persian Mokhtasar
 
 ## Norwegian
 
@@ -236,8 +222,8 @@
 
 ## Russian
 
-- `aqwaf` - Translation by: Ministry of Awqaf, Egypt
 - `abu_adel` - Translation by: Abu Adel
+- `aqwaf` - Translation by: Ministry of Awqaf, Egypt
 - `kuliev` - Translation by: Russian Translation ( Elmir Kuliev )
 - `ru_mokhtasar` - Translation by: Russian Mokhtasar
 
@@ -259,7 +245,6 @@
 - `es_montada` - Translation by: Montada Islamic Foundation
 - `cortes` - Translation by: Spanish Translation(Cortes)
 - `noor` - Translation by: Noor International Center
-- `sp_mokhtasar` - Translation by: Spanish Mokhtasar
 
 ## Swahili
 
@@ -273,7 +258,6 @@
 ## Tagalog
 
 - `tl_darassalam` - Translation by: Dar Al-Salam Center
-- `tl_mokhtasar` - Translation by: Tagalog Mokhtasar
 
 ## Tajik
 
@@ -307,7 +291,6 @@
 - `shahin` - Translation by: Muslim Shahin
 - `britch` - Translation by: Shaban Britch
 - `hamdi` - Translation by: Elmalili Hamdi Yazir
-- `tr_mokhtasar` - Translation by: Turkish Mokhtasar
 
 ## Uighur, uyghur
 
@@ -337,7 +320,6 @@
 
 - `vn_ruwwad` - Translation by: Ruwwad Center
 - `hasan_abdulkarim` - Translation by: Hasan Abdul-Karim
-- `vn_mokhtasar` - Translation by: Vietnamese Mokhtasar
 
 ## Yau,yuw
 
@@ -348,4 +330,4 @@
 - `aykyuni` - Translation by: Shaykh Abu Rahimah Mikael Aykyuni
 
 
-Auto generated on: Fri Sep 15 2023 00:44:50 GMT+0000 (Coordinated Universal Time)
+Auto generated on: Fri Sep 22 2023 00:44:25 GMT+0000 (Coordinated Universal Time)
