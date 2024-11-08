@@ -38,8 +38,8 @@
 - `Antarctica/Palmer`
 - `Antarctica/Rothera`
 - `Antarctica/Troll`
+- `Antarctica/Vostok`
 - `Asia/Riyadh`
-- `Asia/Urumqi`
 - `Pacific/Auckland`
 - `Pacific/Port_Moresby`
 
@@ -670,7 +670,6 @@
 
 ### Mongolia (Country code: 'MN')
 
-- `Asia/Choibalsan`
 - `Asia/Hovd`
 - `Asia/Ulaanbaatar`
 
@@ -1161,4 +1160,4 @@
 - `Africa/Maputo`
 
 
-Auto generated on: Fri Nov 10 2023 00:45:55 GMT+0000 (Coordinated Universal Time)
+Auto generated on: Fri Nov 08 2024 01:35:38 GMT+0000 (Coordinated Universal Time)

@@ -23,8 +23,8 @@
 
 ## Bambara
 
-- `mamadyjani` - Translation by: Baba Mamady Jani
 - `sulimankanti` - Translation by: Suliman Kanti
+- `mamadyjani` - Translation by: Baba Mamady Jani
 
 ## Bengali
 
@@ -64,6 +64,10 @@
 
 - `badkhashani` - Translation by: Mawlawi Muhammad Anwar Badkhashani
 
+## Divehi
+
+- `bakurobe` - Translation by: Abu Bakr Ibrahim Ali (Bakurube)
+
 ## Divehi, dhivehi, maldivian
 
 - `divehi` - Translation by: Office of the president of Maldives
@@ -75,22 +79,15 @@
 
 ## English
 
-- `theclearquran` - Translation by: Dr. Mustafa Khattab, the Clear Quran
-- `bridges` - Translation by: Fadel Soliman, Bridges’ translation
+- `haleem` - Translation by: M.A.S. Abdel Haleem
+- `theclearquran` - Translation by: Dr. Mustafa Khattab, The Clear Quran
+- `taqiusmani` - Translation by: T. Usmani
+- `en_maududi` - Translation by: A. Maududi (Tafhim commentary)
+- `pickthall` - Translation by: M. Pickthall
+- `yusufali` - Translation by: A. Yusuf Ali
 - `sahih` - Translation by: Saheeh International
-- `maarif_ul_quran` - Translation by: Maarif-ul-Quran
-- `hilali` - Translation by: Muhammad Taqi-ud-Din al-Hilali & Muhammad Muhsin Khan
-- `taqiusmani` - Translation by: Mufti Taqi Usmani
-- `abridged_exp_quran` - Translation by: Abridged Explanation of the Quran
-- `haleem` - Translation by: Abdul Haleem
-- `ghali` - Translation by: Dr. Ghali
-- `en_maududi` - Translation by: Tafheem-ul-Quran - Abul Ala Maududi
+- `hilali` - Translation by: Al-Hilali & Khan
 - `transliteration` - Translation by: Transliteration
-- `pickthall` - Translation by: English Translation (Pickthall)
-- `yusufali` - Translation by: Abdullah Yusuf Ali
-- `en_ruwwad` - Translation by: Ruwwad Center
-- `irving` - Translation by: Dr. T. B. Irving
-- `en_wahid_uddin` - Translation by: Maulana Wahiduddin Khan
 
 ## Finnish
 
@@ -175,7 +172,7 @@
 
 - `karakunnu_vanidas` - Translation by: Muhammad Karakunnu and Vanidas Elayavoor
 - `haidar_kanhi` - Translation by: Abdul-Hamid Haidar & Kanhi Muhammad
-- `abdulhameed_kunhi` - Translation by: Malay Translation(Abdul Hameed and Kunhi)
+- `abdulhameed_kunhi` - Translation by: Malayalam Translation(Abdul Hameed and Kunhi)
 
 ## Maranao
 
@@ -225,7 +222,6 @@
 - `abu_adel` - Translation by: Abu Adel
 - `aqwaf` - Translation by: Ministry of Awqaf, Egypt
 - `kuliev` - Translation by: Russian Translation ( Elmir Kuliev )
-- `ru_mokhtasar` - Translation by: Russian Mokhtasar
 
 ## Sindhi
 
@@ -243,7 +239,6 @@
 
 - `isa_garcia` - Translation by: Sheikh Isa Garcia
 - `es_montada` - Translation by: Montada Islamic Foundation
-- `cortes` - Translation by: Spanish Translation(Cortes)
 - `noor` - Translation by: Noor International Center
 
 ## Swahili
@@ -309,6 +304,7 @@
 - `bayan` - Translation by: Bayan-ul-Quran
 - `ur_maududi` - Translation by: Tafheem e Qur'an - Syed Abu Ali Maududi
 - `ur_wahid_uddin` - Translation by: Maulana Wahiduddin Khan
+- `roman_ur_maududi` - Translation by: Abul Ala Maududi(Roman Urdu)
 
 ## Uzbek
 
@@ -330,4 +326,4 @@
 - `aykyuni` - Translation by: Shaykh Abu Rahimah Mikael Aykyuni
 
 
-Auto generated on: Fri Nov 10 2023 00:45:55 GMT+0000 (Coordinated Universal Time)
+Auto generated on: Fri Nov 08 2024 01:35:38 GMT+0000 (Coordinated Universal Time)
